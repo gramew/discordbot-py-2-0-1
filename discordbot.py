@@ -24,6 +24,9 @@ async def on_message(message):
 
     if message.content.startswith(f'{PREFIX}hello'):
         await message.channel.send('Hello!')
+        
+ async def 내스펙(ctx,*,text):
+        await ctx.send(너의 스펙을 알려줄게!\nhttps://enka.network/u/ + text)
 
 
 try:
